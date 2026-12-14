@@ -39,7 +39,7 @@ document.querySelectorAll('[data-service]').forEach((card) => {
 });
 
 // お問い合わせフォーム（FormSubmitのAJAXエンドポイント経由でメール送信）
-const CONTACT_ENDPOINT = 'https://formsubmit.co/ajax/hamana.gyouseishoshi@gmail.com';
+const CONTACT_ENDPOINT = 'https://formsubmit.co/ajax/b7ce90abb38b154a02694c37797fe2e2';
 const CONTACT_FALLBACK_MAIL = 'hamana.gyouseishoshi@gmail.com';
 const contactForm = document.getElementById('contact-form');
 const contactStatus = contactForm && contactForm.querySelector('.contact-status');
